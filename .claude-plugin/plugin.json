@@ -1,0 +1,6 @@
+{
+  "name": "atlas",
+  "version": "0.1.0",
+  "description": "Atlas, a small whale that swims around the terminal behind the text",
+  "types": "./types/index.d.ts"
+}

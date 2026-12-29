@@ -1,0 +1,5 @@
+{
+  "name": "atlas-whale",
+  "owner": { "name": "kbank918" },
+  "plugins": [{ "name": "atlas", "source": "./" }]
+}
